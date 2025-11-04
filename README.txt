@@ -28,10 +28,7 @@ Grafica los resultados para observar los efectos en el dominio del tiempo.
 
 Ejecucion
 
-Para ejecutar el programa:
-
-python am_modulacion.py
-
+Al ejecutar el programa:
 
 Esto generara varias graficas mostrando las señales y sus transformaciones.
 
